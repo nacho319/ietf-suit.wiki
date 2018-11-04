@@ -17,11 +17,11 @@ Attendees:
 
 Twitter: #IETFHackathon & #IETF103
 
-Hackathon Wiki: https://trac.ietf.org/trac/ietf/meeting/wiki/103hackathon
-Etherpad: https://etherpad.tools.ietf.org/p/FUIETF103
-SUIT IETF101: https://gist.github.com/jaimejim/3aa9c6e85e82a353c9fa90794c856d89
-SUIT IETF102: https://gist.github.com/jaimejim/82d53f97a9d011ef13c8750129b84cb1
-Poster info: http://jaimejim.github.io/docs/suit_poster.pdf
+* Hackathon Wiki: https://trac.ietf.org/trac/ietf/meeting/wiki/103hackathon
+* Etherpad: https://etherpad.tools.ietf.org/p/FUIETF103
+* SUIT IETF101: https://gist.github.com/jaimejim/3aa9c6e85e82a353c9fa90794c856d89
+* SUIT IETF102: https://gist.github.com/jaimejim/82d53f97a9d011ef13c8750129b84cb1
+* Poster info: http://jaimejim.github.io/docs/suit_poster.pdf
 
 ## Hackathon 103 goals
 
@@ -104,8 +104,8 @@ The CBOR Diagnostic example is: https://github.com/jaimejim/suit-manifest-genera
 
 ### IETF SUIT Workshop board notes / details
 
-Processor
-GPIO map
+* Processor
+* GPIO map
 
 
 
